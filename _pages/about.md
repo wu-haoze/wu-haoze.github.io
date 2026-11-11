@@ -9,7 +9,7 @@ redirect_from:
 classes: [justify-text, about-page]
 ---
 
-I am an Assistant Professor of Computer Science at [Amherst College](https://www.amherst.edu/){:target="_blank"}. I am also affiliated with [Broadcom](https://www.vmware.com/){:target="_blank"} and the [Manning College of Information and Computer Sciences](https://www.cics.umass.edu/){:target="_blank"} at UMass Amherst.
+I am an Assistant Professor of Computer Science at [Amherst College](https://www.amherst.edu/){:target="_blank"}. I am also affiliated with the [Manning College of Information and Computer Sciences](https://www.cics.umass.edu/){:target="_blank"} at UMass Amherst.
 
 AI is reshaping the future of software, but it also risks making our software more vulnerable. Addressing existing AI safety challenges is essential; at the same time, I believe AI presents a unique opportunity to make software systems SAFER and more capable than ever before. My research aims to advance both goals. Concretely, I am interested in developing core automated reasoning techniques to improve the trustworthiness of AI-enabled systems and designing protocols that combine inductive and logical reasoning to enable scalable automated reasoning.
 
